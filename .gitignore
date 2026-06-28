@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment — NEVER commit credentials
+.env
+.env.*
+.env.local
+.env.railway
+!.env.example
+
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Build output
+dist/
+build/
+
+# Editor
+.vscode/
+.idea/
